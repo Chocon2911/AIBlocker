@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 280px; margin: 12px; font: 13px system-ui, sans-serif; }
+    label { display: block; margin-bottom: 8px; }
+    textarea { width: 100%; box-sizing: border-box; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <label><input type="checkbox" id="enabled"> Bật AIBlocker</label>
+  <label>Kênh bị chặn (mỗi dòng một kênh)
+    <textarea id="blockedAuthors" rows="6"></textarea>
+  </label>
+  <label>Từ khóa của bạn (mỗi dòng một từ)
+    <textarea id="customKeywords" rows="4"></textarea>
+  </label>
+  <script src="popup.js"></script>
+</body>
+</html>

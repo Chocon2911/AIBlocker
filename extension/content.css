@@ -1,0 +1,44 @@
+.aib-card { position: relative !important; }
+
+.aib-blocked > :not(.aib-ui) {
+  filter: blur(28px) !important;
+  pointer-events: none !important;
+}
+
+.aib-cover {
+  position: absolute;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px;
+  text-align: center;
+  background: rgba(15, 15, 15, 0.85);
+  color: #fff;
+  font: 14px/1.4 system-ui, sans-serif;
+  border-radius: 8px;
+}
+
+.aib-show, .aib-report {
+  cursor: pointer;
+  border: 0;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font: 12px system-ui, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+.aib-report {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  z-index: 2001;
+  opacity: 0;
+}
+
+.aib-card:hover > .aib-report, .aib-report:focus-visible { opacity: 0.95; }
+.aib-blocked > .aib-report { display: none; }
