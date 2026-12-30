@@ -9,13 +9,24 @@
   </style>
 </head>
 <body>
-  <label><input type="checkbox" id="enabled"> Bật AIBlocker</label>
-  <label>Kênh bị chặn (mỗi dòng một kênh)
+  <label><input type="checkbox" id="enabled"> <span data-i18n="enabled"></span></label>
+  <label><span data-i18n="language"></span>
+    <select id="language">
+      <option value="auto" data-i18n="auto"></option>
+      <option value="vi">Tiếng Việt</option>
+      <option value="en">English</option>
+    </select>
+  </label>
+  <label><span data-i18n="channels"></span>
     <textarea id="blockedAuthors" rows="6"></textarea>
   </label>
-  <label>Từ khóa của bạn (mỗi dòng một từ)
+  <label><span data-i18n="videos"></span>
+    <textarea id="blockedVideos" rows="3"></textarea>
+  </label>
+  <label><span data-i18n="keywords"></span>
     <textarea id="customKeywords" rows="4"></textarea>
   </label>
+  <script src="i18n.js"></script>
   <script src="popup.js"></script>
 </body>
 </html>

@@ -1,3 +1,8 @@
 node_modules/
 *.zip
 doc/
+dist/
+experiments/ai/build/
+experiments/ai/model/
+experiments/ai/vendor/
+experiments/ai/out/

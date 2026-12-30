@@ -1,7 +1,6 @@
 .aib-card { position: relative !important; }
 
 .aib-blocked > :not(.aib-ui) {
-  filter: blur(28px) !important;
   pointer-events: none !important;
 }
 
@@ -16,13 +15,15 @@
   gap: 8px;
   padding: 8px;
   text-align: center;
+  /* Làm mờ ở lớp che, không ở nội dung: Facebook bọc bài bằng display:contents nên filter vô tác dụng. */
   background: rgba(15, 15, 15, 0.85);
+  backdrop-filter: blur(28px);
   color: #fff;
   font: 14px/1.4 system-ui, sans-serif;
   border-radius: 8px;
 }
 
-.aib-show, .aib-report {
+.aib-show, .aib-report button {
   cursor: pointer;
   border: 0;
   border-radius: 999px;
@@ -30,6 +31,7 @@
   font: 12px system-ui, sans-serif;
   background: #fff;
   color: #111;
+  box-shadow: 0 0 0 1px #0004, 0 2px 6px #0003;
 }
 
 .aib-report {
@@ -37,8 +39,21 @@
   top: 6px;
   left: 6px;
   z-index: 2001;
+  display: flex;
+  gap: 6px;
   opacity: 0;
 }
 
-.aib-card:hover > .aib-report, .aib-report:focus-visible { opacity: 0.95; }
+.aib-card:hover > .aib-report, .aib-report:focus-within { opacity: 0.95; }
 .aib-blocked > .aib-report { display: none; }
+
+/* YouTube: khung xem trước khi di chuột phủ lên thumbnail, nên đặt nút ở phần thông tin. */
+ytd-video-renderer > .aib-report,
+ytd-rich-item-renderer > .aib-report,
+ytd-grid-video-renderer > .aib-report,
+ytd-compact-video-renderer > .aib-report {
+  top: auto;
+  left: auto;
+  right: 6px;
+  bottom: 6px;
+}

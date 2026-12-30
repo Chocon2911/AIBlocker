@@ -1,0 +1,36 @@
+.aib-ai {
+  position: absolute;
+  top: 34px;
+  left: 6px;
+  z-index: 2001;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  max-width: calc(100% - 12px);
+  padding: 3px 4px 3px 10px;
+  border-radius: 12px;
+  background: #ffd54a;
+  color: #241a00;
+  font: 600 12px/1.6 system-ui, sans-serif;
+  box-shadow: 0 0 0 1px #0004, 0 2px 6px #0005;
+}
+.aib-ai button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font: 12px system-ui, sans-serif;
+  background: #fff;
+  color: #111;
+}
+/* YouTube: khung xem trước khi rê chuột phủ lên thumbnail, nên đặt nhãn phía dưới, trên hàng nút chặn. */
+ytd-video-renderer > .aib-ai,
+ytd-rich-item-renderer > .aib-ai,
+ytd-grid-video-renderer > .aib-ai,
+ytd-compact-video-renderer > .aib-ai {
+  top: auto;
+  left: auto;
+  right: 6px;
+  bottom: 36px;
+}

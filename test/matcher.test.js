@@ -18,8 +18,8 @@ test("không chặn bài chỉ nhắc đến nhãn", () => {
 });
 
 test("hashtag phải đúng cả từ", () => {
-  assert.ok(run({ strings: ["cute cat #Sora"] }));
-  assert.strictEqual(run({ strings: ["#sorablue hair"] }), null);
+  assert.ok(run({ strings: ["cute cat #Sora2"] }));
+  assert.strictEqual(run({ strings: ["#sora2blue hair"] }), null);
 });
 
 test("chặn #ai và video AI, không dính #air", () => {

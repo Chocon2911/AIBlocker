@@ -1,0 +1,14 @@
+{
+  "name": "aiblocker",
+  "version": "0.1.5",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "test:e2e": "node --test --test-concurrency=1 e2e/extension.e2e.js",
+    "test:all": "npm test && npm run test:e2e",
+    "package": "node scripts/package.js"
+  },
+  "devDependencies": {
+    "playwright": "^1"
+  }
+}
